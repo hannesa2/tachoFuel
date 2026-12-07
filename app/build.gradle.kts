@@ -115,7 +115,7 @@ configurations.matching { !it.name.startsWith("androidLint") }.configureEach {
 }
 
 dependencies {
-    val composeBom = platform("androidx.compose:compose-bom:2026.09.00")
+    val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
     implementation(composeBom)
     implementation("com.github.AppDevNext.Logcat:LogcatCoreLib:3.6")
     implementation("com.github.AppDevNext.Logcat:LogcatCrashlyticLib:3.6")
